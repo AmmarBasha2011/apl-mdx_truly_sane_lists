@@ -1,0 +1,20 @@
+{
+  "name": "mdx_truly_sane_lists",
+  "package": "mdx-truly-sane-lists",
+  "version": "1.0.0",
+  "title": "مكتبة mdx_truly_sane_lists — مكتبة mdx_truly_sane_lists للغة APL للغة APL",
+  "description": "مكتبة mdx_truly_sane_lists للغة APL. كلمات عربية للغة APL تلف حزمة mdx_truly_sane_lists.",
+  "entry": "mdx_truly_sane_lists_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mdx-truly-sane-lists"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mdx_truly_sane_lists"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mdx_truly_sane_lists"
+}
